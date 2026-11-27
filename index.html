@@ -378,43 +378,6 @@
             gap: 0.8rem;
         }
 
-        /* Research Interests */
-        .interests-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        .interest-card {
-            padding: 2rem;
-            background: linear-gradient(135deg, var(--bg-secondary) 0%, transparent 100%);
-            border: 1px solid var(--border);
-            transition: all 0.3s ease;
-        }
-
-        .interest-card:hover {
-            border-color: var(--accent);
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-        }
-
-        .interest-icon {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-        }
-
-        .interest-title {
-            font-family: 'Instrument Serif', serif;
-            font-size: 1.2rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .interest-desc {
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            font-weight: 300;
-        }
-
         /* Contact Section */
         .contact {
             text-align: center;
@@ -500,10 +463,6 @@
                 gap: 2rem;
             }
 
-            .interests-grid {
-                grid-template-columns: 1fr;
-            }
-
             .contact-links {
                 flex-direction: column;
                 align-items: center;
@@ -536,7 +495,6 @@
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#publications">Publications</a></li>
-                <li><a href="#research">Research</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -677,47 +635,6 @@
                             Read paper →
                         </a>
                     </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="research" class="fade-in">
-            <div class="container">
-                <p class="section-label">Research Interests</p>
-                <h2>What I'm exploring</h2>
-                <div class="interests-grid">
-                    <div class="interest-card">
-                        <div class="interest-icon">🔬</div>
-                        <h3 class="interest-title">Mechanistic Interpretability</h3>
-                        <p class="interest-desc">
-                            Reverse-engineering neural networks to understand the algorithms 
-                            and representations they learn internally.
-                        </p>
-                    </div>
-                    <div class="interest-card">
-                        <div class="interest-icon">🛡️</div>
-                        <h3 class="interest-title">AI Safety & Robustness</h3>
-                        <p class="interest-desc">
-                            Developing methods to ensure AI systems are reliable, 
-                            predictable, and aligned with human intentions.
-                        </p>
-                    </div>
-                    <div class="interest-card">
-                        <div class="interest-icon">🤖</div>
-                        <h3 class="interest-title">Multi-Agent Robotics</h3>
-                        <p class="interest-desc">
-                            Building platforms for simulating, testing, and deploying 
-                            coordinated robotic systems.
-                        </p>
-                    </div>
-                    <div class="interest-card">
-                        <div class="interest-icon">⚡</div>
-                        <h3 class="interest-title">Distributed Systems</h3>
-                        <p class="interest-desc">
-                            Architecting scalable, fault-tolerant infrastructure 
-                            for large-scale AI and data processing.
-                        </p>
-                    </div>
                 </div>
             </div>
         </section>
